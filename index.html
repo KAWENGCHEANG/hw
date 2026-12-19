@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>國小資訊課作業繳交系統</title>
+  <style>
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+      background: #eef6ff; color: #1e293b; text-align: center; padding: 20px;
+    }
+    .box {
+      background: #fff; border: 1px solid #dbeafe; border-radius: 16px;
+      padding: 32px 28px; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08); max-width: 420px;
+    }
+    a.btn {
+      display: inline-block; margin-top: 16px; padding: 12px 24px;
+      background: #2563eb; color: #fff; text-decoration: none;
+      border-radius: 10px; font-weight: 700; font-size: 1.05rem;
+    }
+  </style>
+  <script>
+    // ★ 只要修改這一行！把引號裡換成您的 Google Apps Script 學生網址（/exec 結尾）★
+    var TARGET_URL = 'https://script.google.com/macros/s/AKfycbx9kaCYFCuZr8U35_PpAnhZFhUiDVKwj9CcitzLBCow_kjZfNI_ed2m6qdU9zspaWgZyQ/exec';
+
+    if (TARGET_URL && TARGET_URL.indexOf('https://') === 0) {
+      window.location.replace(TARGET_URL);
+    }
+    window.addEventListener('DOMContentLoaded', function () {
+      var btn = document.getElementById('goBtn');
+      if (btn && TARGET_URL.indexOf('https://') === 0) {
+        btn.href = TARGET_URL;
+      }
+    });
+  </script>
+</head>
+<body>
+  <div class="box">
+    <h2>🎒 正在前往作業繳交系統...</h2>
+    <p>如果畫面沒有自動跳轉，請點下方按鈕進入：</p>
+    <a id="goBtn" class="btn" href="#">點這裡交作業</a>
+  </div>
+</body>
+</html>
